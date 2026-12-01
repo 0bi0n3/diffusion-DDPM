@@ -14,7 +14,7 @@ No study shows that Caption text helps place the next change. Four studies, two 
 
 ## Summary table
 
-"Floor" is the Previous-Target Floor. Lower is better for mIoU's opposite, so read each metric as stated. CIs are 95% paired bootstrap, 1,000 resamples, seed 35, all on the validation split. Test and BornCG were not used for the diffusion studies.
+"Floor" is the Previous-Target Floor. Region LPIPS: lower is better. Region Token Cosine and mIoU: higher is better. CIs are 95% paired bootstrap, 1,000 resamples, seed 35, all on the validation split. Test and BornCG were not used for the diffusion studies.
 
 | Study | Text arms | Metric | Text arm vs Floor (margin, CI) | Text vs no-text (diff, CI) | Verdict on text |
 |---|---|---|---|---|---|
